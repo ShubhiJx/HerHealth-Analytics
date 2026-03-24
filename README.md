@@ -35,7 +35,11 @@ This project analyzes women’s health data, focusing on **PCOS/PCOD** and assoc
 - `pcos_cleaned.csv` – cleaned dataset  
 - `HerHealth_Analyiss.ipynb` – Jupyter notebook with all analysis and plots
 
----
+## Tools Used
+- Python 🐍
+- Pandas
+- Seaborn & Matplotlib
+- Jupyter Notebook
 
 **Author:** 
 Shubhi Jain
